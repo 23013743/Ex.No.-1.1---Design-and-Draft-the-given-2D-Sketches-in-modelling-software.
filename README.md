@@ -13,36 +13,31 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.First open the Autodesk 360 fusion software and explore the entire software then choose create 
+a new design in which we can create our designs 
+2.Select the XY plane and the type of angle required for our design then select the plane and 
+angle to start a new sketch  
+3.Draw the vertical centre line on the selected plane and angle to make the desired sketch 
+symmetrical  
+4.Draw the circles on the Top to make top circles using the given diameters, now the top circles 
+are finally created  
+5.Draw the circles in the bottom to make bottom circles using the given diameters, now the 
+bottom circles are finally created  
+6.Join the circles using the arcs so that the outer shape is formed, now we can see the outline of 
+experiment we are creating  
+7.Now draw the inner shape using lines and arcs to create the inner details of the desired 
+experiment 
+8.Use the trim tool from the modify option to trim the unwanted lines on the sketch  
+9.Now give all the required dimensions to the sketch from or by using the dimension tool 
+10.Check whether the sketch matches the given ideal figure and extrude the diagram and move to 
+the next step 
+11.Finish the sketch and make a drawing file and save the experiment
+##INPUT
+<img width="731" height="417" alt="Screenshot 2026-12-21 101045" src="https://github.com/user-attachments/assets/c60b7838-e755-4f3f-9f94-2c42e83a5088" />
+<img width="772" height="403" alt="Screenshot 2026-12-21 101052" src="https://github.com/user-attachments/assets/6d9a253f-cfa7-489a-a3ce-f1fbd846e2a9" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+##OUTPUT
+<img width="800" height="463" alt="Screenshot 2026-12-21 101100" src="https://github.com/user-attachments/assets/d7da18fe-b5a7-4896-b8f4-0a277332dac4" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
-
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
-
-## OUTPUT
-
-
-## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+##RESULT 
+Thus the given sketch is drawn and drafted using the Autodesk fusion 360
